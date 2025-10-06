@@ -17,5 +17,6 @@ def about(request) -> HttpResponse:
 
 
 
+
 def page_not_found(request, exception) -> HttpResponseNotFound:
     return HttpResponseNotFound("Страница не найдена")
